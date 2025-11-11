@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <!-- daisy ui cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+     <!-- tailwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="bg-[#f4f5f7] h-full">
+<div class="max-w-[450px] mx-auto bg-white rounded-b-3xl">
+        <div class="nav_bar border-b-2 border-gray-300 py-3 px-7 min-h-[84px] flex justify-between items-center">
+        <div class="flex items-center">
+         <div>      
+            <img src="./assets/Group.png" alt="" class="h-[60px]">
+         </div>
+         <div>
+            <h1 class="font-bold">$<span id="defaultBalance">4500</span></h1>
+            <p class="text-[#08080880]">Available Balance</p>
+         </div>
+        </div>
+
+        <div>
+            <button class="btn text-[#08080880]"><i class="rotate-180 fa-solid fa-arrow-right-from-bracket"></i> Log Out</button>
+        </div>
+    </div>
+
+    <div class="title_bar px-5 mt-8">
+        <h1 class="font-bold">🔥 Welcome to Payooo!</h1>
+        <p class="text-[#08080880]">Enjoy easy and convenient financial services with us. Cashout charge is low and </p>
+    </div>
+
+    <div class="transections  pb-7 px-5 mt-8 grid grid-cols-3 gap-5 ">
+        <div id="addMoneyDiv" class="cursor-pointer border-2 border-gray-300 h-[90px] text-center py-5 rounded-2xl transactionDiv">
+            <div><img src="./assets/wallet1.png" alt="" class="mx-auto"></div>
+            <p class="text-gray-600 text-[15px] ">Add Money</p>
+         </div>
+        <div id="cashOutDiv" class="cursor-pointer border-1 border-gray-300 h-[90px] text-center py-5 rounded-2xl transactionDiv">
+            <div><img src="./assets/send1.png" alt="" class="mx-auto"></div>
+            <p class="text-gray-600 text-[15px]">Cashout</p>
+         </div>
+        <div class="border-1 border-gray-300 h-[90px] text-center py-5 rounded-2xl transactionDiv">
+            <div><img src="./assets/money1.png" alt="" class="mx-auto"></div>
+            <p class="text-gray-600 text-[15px]">Transfer Money</p>
+         </div>
+        <div class="border-1 border-gray-300 h-[90px] text-center py-5 rounded-2xl transactionDiv">
+            <div><img src="./assets/bonus1.png" alt="" class="mx-auto"></div>
+            <p class="text-gray-600 text-[15px] ">Get Bonus</p>
+         </div>
+        <div id="paybillDiv" class="border-1 border-gray-300 h-[90px] text-center py-5 rounded-2xl transactionDiv">
+            <div><img src="./assets/purse1.png" alt="" class="mx-auto"></div>
+            <p class="text-gray-600 text-[15px] ">Pay bil</p>
+         </div>
+        <div id="transactionInfoDiv" class="border-1 border-gray-300 cursor-pointer h-[90px] text-center py-5 rounded-2xl transactionDiv">
+            <div><img src="./assets/transaction1.png" alt="" class="mx-auto"></div>
+            <p class="text-gray-600 text-[15px] ">Transaction</p>
+         </div>
+    </div>
+</div>
+
+<div id="addMoneyForm" class="payment max-w-[450px] mx-auto transactionForm">
+    <div class=" p-5">
+        <h1 class="font-bold">Add Money</h1>
+        <div class="bg-white mt-5 rounded-3xl">
+            <div class="child_container p-6 mb-10">
+                <h1>Select A Bank</h1>
+                 <select class="select bg-[#f4f5f7] w-full rounded-3xl">
+                    <option disabled selected class="text-gray-500">Select bank</option>
+                    <option>AB Bank</option>
+                    <option>Dutch Bangla Bank</option>
+                    <option>Islami Bank</option>
+                 </select>
+                 <label class="font-semibold" for="">Bank Account Number</label>
+                 <br>
+                 <input id="accId" type="text" placeholder="Enter 11 digit account number" class="mt-3 input bg-[#f4f5f7] rounded-3xl w-full" />
+    
+                 <label class="font-semibold" for="">Amount To Add</label>
+                 <br>
+                 <input id="amountId" type="text" placeholder="Add Amount to withdraw" class="mt-3 input bg-[#f4f5f7] rounded-3xl w-full" />
+    
+                 <label class="font-semibold" for="">Pin Number</label>
+                 <br>
+                 <input id="pinId" type="text" placeholder="Enter 4 Digit Pin" class="mt-3 input bg-[#f4f5f7] rounded-3xl w-full" />
+                 <button class="mt-5 btn bg-[#0874F2] w-full rounded-3xl text-white" id="addMoneyBtn">Add Money</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div id="cashOutForm" class="payment max-w-[450px] mx-auto transactionForm" style="display: none;" >
+    <div class=" p-5">
+        <h1 class="font-bold">Cash Out</h1>
+        <div class="bg-white mt-5 rounded-3xl">
+            <div class="child_container p-6 mb-20">
+                 <label class="font-semibold" for="">Agent Number</label>
+                 <br>
+                 <input id="accId" type="text" placeholder="Enter 11 digit number" class="mt-3 input bg-[#f4f5f7] rounded-3xl w-full" />
+    
+                 <label class="font-semibold" for="">Amount</label>
+                 <br>
+                 <input id="amountId" type="text" placeholder="Enter Amount to withdraw" class="mt-3 input bg-[#f4f5f7] rounded-3xl w-full" />
+    
+                 <label class="font-semibold" for="">Pin Number</label>
+                 <br>
+                 <input id="pinId" type="text" placeholder="Enter 4 Digit Pin" class="mt-3 input bg-[#f4f5f7] rounded-3xl w-full" />
+                 <button class="mt-5 btn bg-[#0874F2] w-full rounded-3xl text-white" id="withdrawBtn">Withdraw Money</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="paybillForm" class="payment max-w-[450px] mx-auto transactionForm my-5" style="display: none;">
+        <h1>Pay Bill</h1>
+    </div>
+    <div id="mainTransactionForm" class="my-5 payment max-w-[450px] mx-auto transactionForm bg-white rounded-xl p-2">
+        <div class="flex justify-between items-center">
+            <h1>Transactions</h1>
+        <p>View All</p>
+        </div>
+        <div id="transaction-container">
+            
+        </div>
+    </div>
+
+<script src="./home.js"></script>
+</body>
+</html>

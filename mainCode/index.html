@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- daisy ui cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+     <!-- tailwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+    <body class="max-w-[450px] mx-auto bg-[#f4f5f7] h-[100vh] flex flex-col justify-center items-center">
+    
+
+    <div class="bg-[url(./assets/bg.png)] h-[150px] w-[316px] flex justify-center items-center">
+        <img src="./assets/Group.png" alt="">
+    </div>
+
+    <form class=" bg-white rounded-2xl p-8 w-3/5">
+        <div>
+            <label class="font-semibold" for="numberId">Mobile Number</label>
+            <br>
+            <input id="numberId" type="text" placeholder="Enter Your Number" class="mt-3 input bg-[#f4f5f7] rounded-3xl w-full" />
+        </div>
+
+        <div class="mt-5">
+            <label class="font-semibold" for="">4 Digit Pin</label>
+            <br>
+            <input id="pinId" type="text" placeholder="Enter 4 Digit Pin" class="mt-3 input bg-[#f4f5f7] rounded-3xl w-full" />
+        </div>
+
+        <button class="mt-5 btn bg-[#0874F2] w-full rounded-3xl text-white" id="logInBtn">Primary</button>
+    </form>
+    
+    <script src="./script.js"></script>
+</body>
+</html>
